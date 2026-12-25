@@ -1,0 +1,7 @@
+{
+  "name": "sudoku-master",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A modern Sudoku game powered by a randomized C++ engine compiled to WebAssembly.",
+  "scripts": { "start": "python -m http.server 8000 --directory web" }
+}
